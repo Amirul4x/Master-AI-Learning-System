@@ -1,0 +1,329 @@
+[
+  {
+    "hskLevel": 1,
+    "lessonNumber": 1,
+    "title": "你好 - Greetings",
+    "lines": [
+      {
+        "lineId": "hsk1-l1-line1",
+        "chinese": "你好！",
+        "pinyin": "Nǐ hǎo!",
+        "translation": "Hello!",
+        "words": [
+          {
+            "word": "你",
+            "pinyin": "nǐ",
+            "meaning": "you"
+          },
+          {
+            "word": "好",
+            "pinyin": "hǎo",
+            "meaning": "good, well"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk1-l1-line2",
+        "chinese": "你好吗？",
+        "pinyin": "Nǐ hǎo ma?",
+        "translation": "How are you?",
+        "words": [
+          {
+            "word": "你",
+            "pinyin": "nǐ",
+            "meaning": "you"
+          },
+          {
+            "word": "好",
+            "pinyin": "hǎo",
+            "meaning": "good, well"
+          },
+          {
+            "word": "吗",
+            "pinyin": "ma",
+            "meaning": "question particle"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk1-l1-line3",
+        "chinese": "我很好。",
+        "pinyin": "Wǒ hěn hǎo.",
+        "translation": "I am very well.",
+        "words": [
+          {
+            "word": "我",
+            "pinyin": "wǒ",
+            "meaning": "I, me"
+          },
+          {
+            "word": "很",
+            "pinyin": "hěn",
+            "meaning": "very"
+          },
+          {
+            "word": "好",
+            "pinyin": "hǎo",
+            "meaning": "good, well"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk1-l1-line4",
+        "chinese": "谢谢！",
+        "pinyin": "Xièxie!",
+        "translation": "Thank you!",
+        "words": [
+          {
+            "word": "谢谢",
+            "pinyin": "xièxie",
+            "meaning": "thank you"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk1-l1-line5",
+        "chinese": "不客气。",
+        "pinyin": "Bù kèqi.",
+        "translation": "You're welcome.",
+        "words": [
+          {
+            "word": "不",
+            "pinyin": "bù",
+            "meaning": "no, not"
+          },
+          {
+            "word": "客气",
+            "pinyin": "kèqi",
+            "meaning": "polite"
+          }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk1-l1-gp1",
+        "title": "Basic Greetings - 你好 (nǐ hǎo)",
+        "description": "你好 (nǐ hǎo) is the most common way to greet someone in Chinese. It literally means 'you good' and is used at any time of day.",
+        "examples": [
+          {
+            "chinese": "老师，你好！",
+            "pinyin": "Lǎoshī, nǐ hǎo!",
+            "translation": "Hello, teacher!"
+          },
+          {
+            "chinese": "大家好！",
+            "pinyin": "Dàjiā hǎo!",
+            "translation": "Hello, everyone!"
+          }
+        ]
+      },
+      {
+        "id": "hsk1-l1-gp2",
+        "title": "Question Particle - 吗 (ma)",
+        "description": "吗 (ma) is placed at the end of a statement to turn it into a yes/no question. No word order change is needed.",
+        "examples": [
+          {
+            "chinese": "你是学生吗？",
+            "pinyin": "Nǐ shì xuésheng ma?",
+            "translation": "Are you a student?"
+          },
+          {
+            "chinese": "这是书吗？",
+            "pinyin": "Zhè shì shū ma?",
+            "translation": "Is this a book?"
+          }
+        ]
+      },
+      {
+        "id": "hsk1-l1-gp3",
+        "title": "Intensifier - 很 (hěn)",
+        "description": "很 (hěn) means 'very' but in Chinese, it's often used even when no emphasis is intended. It links the subject with an adjective.",
+        "examples": [
+          {
+            "chinese": "他很高。",
+            "pinyin": "Tā hěn gāo.",
+            "translation": "He is tall."
+          },
+          {
+            "chinese": "今天很冷。",
+            "pinyin": "Jīntiān hěn lěng.",
+            "translation": "Today is cold."
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "hskLevel": 1,
+    "lessonNumber": 2,
+    "title": "自我介绍 - Self Introduction",
+    "lines": [
+      {
+        "lineId": "hsk1-l2-line1",
+        "chinese": "我叫李明。",
+        "pinyin": "Wǒ jiào Lǐ Míng.",
+        "translation": "My name is Li Ming.",
+        "words": [
+          {
+            "word": "我",
+            "pinyin": "wǒ",
+            "meaning": "I, me"
+          },
+          {
+            "word": "叫",
+            "pinyin": "jiào",
+            "meaning": "to be called"
+          },
+          {
+            "word": "李明",
+            "pinyin": "Lǐ Míng",
+            "meaning": "Li Ming (name)"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk1-l2-line2",
+        "chinese": "你叫什么名字？",
+        "pinyin": "Nǐ jiào shénme míngzi?",
+        "translation": "What is your name?",
+        "words": [
+          {
+            "word": "你",
+            "pinyin": "nǐ",
+            "meaning": "you"
+          },
+          {
+            "word": "叫",
+            "pinyin": "jiào",
+            "meaning": "to be called"
+          },
+          {
+            "word": "什么",
+            "pinyin": "shénme",
+            "meaning": "what"
+          },
+          {
+            "word": "名字",
+            "pinyin": "míngzi",
+            "meaning": "name"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk1-l2-line3",
+        "chinese": "我是中国人。",
+        "pinyin": "Wǒ shì Zhōngguó rén.",
+        "translation": "I am Chinese.",
+        "words": [
+          {
+            "word": "我",
+            "pinyin": "wǒ",
+            "meaning": "I, me"
+          },
+          {
+            "word": "是",
+            "pinyin": "shì",
+            "meaning": "to be"
+          },
+          {
+            "word": "中国",
+            "pinyin": "Zhōngguó",
+            "meaning": "China"
+          },
+          {
+            "word": "人",
+            "pinyin": "rén",
+            "meaning": "person"
+          }
+        ]
+      },
+      {
+        "lineId": "hsk1-l2-line4",
+        "chinese": "你是哪国人？",
+        "pinyin": "Nǐ shì nǎ guó rén?",
+        "translation": "What is your nationality?",
+        "words": [
+          {
+            "word": "你",
+            "pinyin": "nǐ",
+            "meaning": "you"
+          },
+          {
+            "word": "是",
+            "pinyin": "shì",
+            "meaning": "to be"
+          },
+          {
+            "word": "哪",
+            "pinyin": "nǎ",
+            "meaning": "which"
+          },
+          {
+            "word": "国",
+            "pinyin": "guó",
+            "meaning": "country"
+          },
+          {
+            "word": "人",
+            "pinyin": "rén",
+            "meaning": "person"
+          }
+        ]
+      }
+    ],
+    "grammarPoints": [
+      {
+        "id": "hsk1-l2-gp1",
+        "title": "Verb 叫 (jiào) - To be called",
+        "description": "叫 (jiào) is used to state one's name. Structure: Subject + 叫 + Name",
+        "examples": [
+          {
+            "chinese": "她叫玛丽。",
+            "pinyin": "Tā jiào Mǎlì.",
+            "translation": "Her name is Mary."
+          },
+          {
+            "chinese": "我们老师叫王老师。",
+            "pinyin": "Wǒmen lǎoshī jiào Wáng lǎoshī.",
+            "translation": "Our teacher is called Teacher Wang."
+          }
+        ]
+      },
+      {
+        "id": "hsk1-l2-gp2",
+        "title": "Question Word 什么 (shénme) - What",
+        "description": "什么 (shénme) means 'what' and stays in the same position where the answer would be.",
+        "examples": [
+          {
+            "chinese": "这是什么？",
+            "pinyin": "Zhè shì shénme?",
+            "translation": "What is this?"
+          },
+          {
+            "chinese": "你喜欢什么？",
+            "pinyin": "Nǐ xǐhuan shénme?",
+            "translation": "What do you like?"
+          }
+        ]
+      },
+      {
+        "id": "hsk1-l2-gp3",
+        "title": "Verb 是 (shì) - To be",
+        "description": "是 (shì) is used to link two nouns or indicate identity, nationality, occupation, etc.",
+        "examples": [
+          {
+            "chinese": "我是学生。",
+            "pinyin": "Wǒ shì xuésheng.",
+            "translation": "I am a student."
+          },
+          {
+            "chinese": "他是医生。",
+            "pinyin": "Tā shì yīshēng.",
+            "translation": "He is a doctor."
+          }
+        ]
+      }
+    ]
+  }
+]

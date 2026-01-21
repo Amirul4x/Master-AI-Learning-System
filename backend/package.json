@@ -1,0 +1,49 @@
+{
+  "name": "mandarin-master-backend",
+  "version": "1.0.0",
+  "description": "Backend API for Mandarin Master Chinese learning application",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "ts-node-dev --respawn --transpile-only src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "test": "jest",
+    "import:lessons": "ts-node src/scripts/import_lessons.ts"
+  },
+  "keywords": ["chinese", "learning", "hsk", "education"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcrypt": "^5.1.1",
+    "jsonwebtoken": "^9.0.2",
+    "dotenv": "^16.3.1",
+    "cors": "^2.8.5",
+    "express-validator": "^7.0.1",
+    "express-rate-limit": "^6.10.0",
+    "uuid": "^9.0.0",
+    "axios": "^1.5.0",
+    "multer": "^1.4.5-lts.1",
+    "aws-sdk": "^2.1450.0",
+    "cookie-parser": "^1.4.6",
+    "morgan": "^1.10.0"
+  },
+  "devDependencies": {
+    "@types/express": "^4.17.17",
+    "@types/node": "^20.5.9",
+    "@types/bcrypt": "^5.0.0",
+    "@types/jsonwebtoken": "^9.0.2",
+    "@types/cors": "^2.8.13",
+    "@types/uuid": "^9.0.2",
+    "@types/multer": "^1.4.7",
+    "@types/cookie-parser": "^1.4.3",
+    "@types/morgan": "^1.9.5",
+    "@types/jest": "^29.5.4",
+    "typescript": "^5.2.2",
+    "ts-node": "^10.9.1",
+    "ts-node-dev": "^2.0.0",
+    "jest": "^29.6.4",
+    "ts-jest": "^29.1.1"
+  }
+}

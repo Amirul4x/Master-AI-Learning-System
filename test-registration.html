@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Direct Registration Test</title>
+    <style>
+        body { font-family: Arial; padding: 50px; max-width: 500px; margin: 0 auto; }
+        input { width: 100%; padding: 10px; margin: 5px 0 15px 0; font-size: 16px; }
+        button { padding: 12px 24px; font-size: 16px; background: #178C8C; color: white; border: none; cursor: pointer; }
+        button:disabled { background: #ccc; cursor: not-allowed; }
+        .message { margin-top: 20px; padding: 15px; border-radius: 5px; }
+        .success { background: #d4edda; color: #19682c; }
+        .error { background: #f8d7da; color: #721c24; }
+    </style>
+</head>
+<body>
+    <h1>Direct Registration Test</h1>
+    <form id="regForm">
+        <label>Email:</label>
+        <input type="email" id="email" required>
+        
+        <label>Username:</label>
+        <input type="text" id="username" required>
+        
+        <label>Password:</label>
+        <input type="password" id="password" required>
+        
+        <button type="submit" id="submitBtn">Register</button>
+    </form>
+    <div id="message"></div>
+
+    <script>
+        document.getElementById('regForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const btn = document.getElementById('submitBtn');
+            const msgDiv = document.getElementById('message');
+            
+            btn.disabled = true;
+            btn.textContent = 'Registering...';
+            msgDiv.innerHTML = '';
+            
+            const email = document.getElementById('email').value;
+            const username = document.getElementById('username').value;
+            const password = document.getElementById('password').value;
+            
+            try {
+                const response = await fetch('http://localhost:5000/api/auth/register', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    credentials: 'include',
+                    body: JSON.stringify({ email, username, password, preferredLanguage: 'en' })
+                });
+                
+                const data = await response.json();
+                
+                if (response.ok) {
+                    msgDiv.className = 'message success';
+                    msgDiv.textContent = 'SUCCESS! User registered: ' + data.user.username + '. Redirecting...';
+                    setTimeout(() => window.location.href = 'http://localhost:3000/dashboard', 2000);
+                } else {
+                    msgDiv.className = 'message error';
+                    msgDiv.textContent = 'ERROR: ' + (data.error || data.message || JSON.stringify(data));
+                }
+            } catch (error) {
+                msgDiv.className = 'message error';
+                msgDiv.textContent = 'ERROR: ' + error.message;
+            } finally {
+                btn.disabled = false;
+                btn.textContent = 'Register';
+            }
+        });
+    </script>
+</body>
+</html>
